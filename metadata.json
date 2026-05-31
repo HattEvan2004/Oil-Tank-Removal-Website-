@@ -1,0 +1,6 @@
+{
+  "name": "Halifax Oil Tank Pros",
+  "description": "Professional oil tank removal and installation services in Halifax, Nova Scotia. Modern, reliable, and clean contracting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
